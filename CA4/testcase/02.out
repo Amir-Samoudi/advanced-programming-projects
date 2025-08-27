@@ -1,0 +1,34 @@
+0 Car 1: Arrived -> Stage 3
+0 Car 2: Arrived -> Stage 4
+5 Car 1: Stage 3 -> Stage 2
+7 Car 2: Stage 4 -> Stage 5
+9 Car 1: Stage 2 -> Stage 5
+9 Car 3: Arrived -> Stage 2
+9 Car 4: Arrived -> Queue 5
+13 Car 3: Stage 2 -> Stage 4
+15 Car 2: Stage 5 -> Stage 1
+15 Car 4: Queue 5 -> Stage 5
+17 Car 2: Stage 1 -> Done
+18 Car 1: Stage 5 -> Done
+Number of washed cars: 2
+Number of cars in queue: 0
+Number of cars being washed: 0
+Income: 30000
+20 Car 3: Stage 4 -> Stage 1
+22 Car 3: Stage 1 -> Done
+23 Car 4: Stage 5 -> Stage 1
+25 Car 4: Stage 1 -> Done
+29 Car 5: Arrived -> Stage 4
+29 Car 6: Arrived -> Stage 4
+29 Car 7: Arrived -> Stage 2
+33 Car 7: Stage 2 -> Stage 3
+36 Car 5: Stage 4 -> Stage 2
+37 Car 6: Stage 4 -> Stage 5
+38 Car 7: Stage 3 -> Done
+40 Car 5: Stage 2 -> Stage 1
+42 Car 5: Stage 1 -> Done
+45 Car 6: Stage 5 -> Done
+Number of washed cars: 4
+Number of cars in queue: 0
+Number of cars being washed: 0
+Income: 40000

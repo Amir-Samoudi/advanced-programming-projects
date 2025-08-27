@@ -1,0 +1,14 @@
+car_arrival 3 2 5
+car_arrival 4 5 1
+pass_time 9
+car_arrival 2 4 1
+car_arrival 5 1
+pass_time 10
+get_stage_status 2
+pass_time 10
+car_arrival 4 2 1
+car_arrival 4 5
+car_arrival 2 3
+pass_time 20
+get_stage_status 1
+pass_time 50
